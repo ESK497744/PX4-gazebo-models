@@ -1,0 +1,50 @@
+<?xml version="1.0"?>
+<sdf version="1.9">
+  <model name="avci_surface">
+    <static>true</static>
+
+    <link name="surface_link">
+
+      <visual name="grass_visual">
+        <pose>0 0 0.001 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <uri>model://avci_surface/meshes/grass_ground.obj</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <pbr>
+            <metal>
+              <albedo_map>model://avci_surface/materials/textures/Grass.png</albedo_map>
+              <metalness>0</metalness>
+              <roughness>1</roughness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+
+      <visual name="asphalt_visual">
+        <pose>4.5 0 0.003 0 0 0</pose>
+        <geometry>
+          <mesh>
+            <uri>model://avci_surface/meshes/asphalt_runway.obj</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <ambient>1 1 1 1</ambient>
+          <diffuse>1 1 1 1</diffuse>
+          <pbr>
+            <metal>
+              <albedo_map>model://avci_surface/materials/textures/Asphalt.png</albedo_map>
+              <metalness>0</metalness>
+              <roughness>1</roughness>
+            </metal>
+          </pbr>
+        </material>
+      </visual>
+
+    </link>
+  </model>
+</sdf>
